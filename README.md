@@ -1,6 +1,4 @@
-待補：Unity 場景視窗截圖
-
-待補：遊戲執行畫面截圖
+<img width="970" height="545" alt="螢幕擷取畫面 2026-12-27 165958" src="https://github.com/user-attachments/assets/86f3864b-4226-4034-a825-b313c6defc94" />
 
 github 連結
 
@@ -8,7 +6,7 @@ https://github.com/dosmond20504/1151VR-HW8-412262383-LinYenFu
 
 youtube 連結
 
-待補：YouTube 遊玩影片連結
+https://youtu.be/AzBpRIGqezs
 
 製作內容
 
